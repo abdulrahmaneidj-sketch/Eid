@@ -1,0 +1,132 @@
+[
+  {
+    "id": 1,
+    "title": "Quiz 1",
+    "question": "Question based on Case 4: Example finding",
+    "image": "ecg_cases/case_04.png",
+    "options": [
+      "Normal sinus rhythm",
+      "Atrial fibrillation",
+      "ST elevation (MI)",
+      "Complete heart block"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": 2,
+    "title": "Quiz 2",
+    "question": "Question based on Case 7: Example finding",
+    "image": "ecg_cases/case_07.png",
+    "options": [
+      "Normal sinus rhythm",
+      "Atrial fibrillation",
+      "ST elevation (MI)",
+      "Complete heart block"
+    ],
+    "answer_index": 3
+  },
+  {
+    "id": 3,
+    "title": "Quiz 3",
+    "question": "Question based on Case 10: Example finding",
+    "image": "ecg_cases/case_10.png",
+    "options": [
+      "Normal sinus rhythm",
+      "Atrial fibrillation",
+      "ST elevation (MI)",
+      "Complete heart block"
+    ],
+    "answer_index": 2
+  },
+  {
+    "id": 4,
+    "title": "Quiz 4",
+    "question": "Question based on Case 13: Example finding",
+    "image": "ecg_cases/case_13.png",
+    "options": [
+      "Normal sinus rhythm",
+      "Atrial fibrillation",
+      "ST elevation (MI)",
+      "Complete heart block"
+    ],
+    "answer_index": 1
+  },
+  {
+    "id": 5,
+    "title": "Quiz 5",
+    "question": "Question based on Case 16: Example finding",
+    "image": "ecg_cases/case_16.png",
+    "options": [
+      "Normal sinus rhythm",
+      "Atrial fibrillation",
+      "ST elevation (MI)",
+      "Complete heart block"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": 6,
+    "title": "Quiz 6",
+    "question": "Question based on Case 19: Example finding",
+    "image": "ecg_cases/case_19.png",
+    "options": [
+      "Normal sinus rhythm",
+      "Atrial fibrillation",
+      "ST elevation (MI)",
+      "Complete heart block"
+    ],
+    "answer_index": 3
+  },
+  {
+    "id": 7,
+    "title": "Quiz 7",
+    "question": "Question based on Case 22: Example finding",
+    "image": "ecg_cases/case_22.png",
+    "options": [
+      "Normal sinus rhythm",
+      "Atrial fibrillation",
+      "ST elevation (MI)",
+      "Complete heart block"
+    ],
+    "answer_index": 2
+  },
+  {
+    "id": 8,
+    "title": "Quiz 8",
+    "question": "Question based on Case 25: Example finding",
+    "image": "ecg_cases/case_25.png",
+    "options": [
+      "Normal sinus rhythm",
+      "Atrial fibrillation",
+      "ST elevation (MI)",
+      "Complete heart block"
+    ],
+    "answer_index": 1
+  },
+  {
+    "id": 9,
+    "title": "Quiz 9",
+    "question": "Question based on Case 28: Example finding",
+    "image": "ecg_cases/case_28.png",
+    "options": [
+      "Normal sinus rhythm",
+      "Atrial fibrillation",
+      "ST elevation (MI)",
+      "Complete heart block"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": 10,
+    "title": "Quiz 10",
+    "question": "Question based on Case 31: Example finding",
+    "image": "ecg_cases/case_31.png",
+    "options": [
+      "Normal sinus rhythm",
+      "Atrial fibrillation",
+      "ST elevation (MI)",
+      "Complete heart block"
+    ],
+    "answer_index": 3
+  }
+]

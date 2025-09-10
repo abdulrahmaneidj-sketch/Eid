@@ -1,0 +1,37 @@
+[
+  {
+    "id": "education",
+    "title": "التعليم",
+    "description": "أساسيات ECG"
+  },
+  {
+    "id": "cases",
+    "title": "الحالات",
+    "description": "قائمة الحالات"
+  },
+  {
+    "id": "tests",
+    "title": "الاختبارات",
+    "description": "أسئلة تفاعلية"
+  },
+  {
+    "id": "faq",
+    "title": "الأسئلة الشائعة",
+    "description": "FAQ"
+  },
+  {
+    "id": "notes",
+    "title": "الملاحظات",
+    "description": "نصائح فنية"
+  },
+  {
+    "id": "images",
+    "title": "الصور",
+    "description": "صور توضيحية"
+  },
+  {
+    "id": "sources",
+    "title": "المصادر",
+    "description": "مراجع"
+  }
+]
